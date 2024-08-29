@@ -1,1 +1,1 @@
-[Enunciado del Proyecto](https://github.com/acevedovanesa26/Proyecto/wiki/Enunciado-del-Proyecto)
+[Modelo Conceptual](https://github.com/acevedovanesa26/Proyecto/wiki/Modelo-Conceptual)
