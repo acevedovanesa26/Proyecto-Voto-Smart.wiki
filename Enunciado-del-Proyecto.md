@@ -22,6 +22,7 @@ Exportación de Resultados: Permite exportar los resultados y los informes asoci
 Lenguaje de Programación: Java
 Framework: Spring Boot
 Base de Datos: SQLite o PostgreSQL
+
 **4. Instalación y Configuración**
 Requisitos Previos
 Java JDK 11 o superior: Asegúrate de tener instalado Java Development Kit 11 o una versión superior para ejecutar la aplicación.
