@@ -1,14 +1,4 @@
-Índice
 
-Introducción
-Características
-Tecnologías Utilizadas
-Instalación y Configuración
-Uso
-
-Estructura del Proyecto
-Contribuciones
-Contacto
 
 **1. Introducción**
 La aplicación de votaciones digitales es una herramienta desarrollada en Java para la organización y gestión de votaciones en línea, dirigida principalmente a administradores que supervisan y gestionan los procesos de votación. La plataforma permite a los administradores crear, configurar y supervisar encuestas y elecciones, proporcionando una interfaz robusta para la gestión y análisis de datos de votación.
