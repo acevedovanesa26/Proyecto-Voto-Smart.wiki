@@ -4,7 +4,7 @@
 
 ### Características Creación de Votaciones: Los administradores pueden crear votaciones con múltiples opciones. Participación en Votaciones: Los usuarios pueden votar de manera anónima y segura. Resultados en Tiempo Real: Visualización de los resultados y estadísticas en tiempo real. Autenticación de Usuarios: Seguridad mediante autenticación y autorización. Interfaz de Usuario Amigable: Diseño intuitivo y fácil de usar. Exportación de Resultados: Opción para exportar los resultados en formatos comunes (PDF).
 
-## Tecnologías Utilizadas Lenguaje de Programación: Java Framework: Spring Boot Base de Datos: SQLite o PostgreSQL Autenticación: Spring Security Testing: JUnit, Mockito
+## Tecnologías Utilizadas Lenguaje de Programación: Java Framework: Spring Boot Base de Datos: SQLite o PostgreSQL 
 
 Instalación y Configuración
 Requisitos Previos Java JDK 11 o superior Maven (para gestión de dependencias) SQLite o PostgreSQL
