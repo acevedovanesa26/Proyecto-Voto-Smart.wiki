@@ -1,6 +1,4 @@
-Claro, aquí está el texto revisado y formalizado para la aplicación de votaciones digitales para la elección de personeros de colegio, con un límite de cinco candidatos:
 
----
 
 ### 1. Introducción
 
