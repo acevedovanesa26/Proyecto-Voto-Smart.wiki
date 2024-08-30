@@ -10,7 +10,6 @@
 * [Historias de Usuario](https://github.com/acevedovanesa26/Proyecto/wiki/Historias-de-Usuario)
 
 ***
-# **Diseño UML de la solución**
-* [Requerimientos]()
+
 
 
