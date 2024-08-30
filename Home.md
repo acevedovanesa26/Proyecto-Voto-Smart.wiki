@@ -1,7 +1,7 @@
 
-###  **Proyecto de Votaciones Digitales**
+###  **Proyecto de Votaciones Digitales "Voto Smart"**
 
-La aplicación de votaciones digitales es una herramienta desarrollada en Java para la organización y gestión de votaciones en línea. Permite a los administradores crear, participar y gestionar encuestas y elecciones de manera segura y eficiente. La aplicación está diseñada para ofrecer una experiencia de usuario intuitiva y asegurar la integridad de los datos.
+La aplicación de votaciones digitales "Voto Smart" es una herramienta diseñada para simplificar y gestionar elecciones escolares, como la elección de personeros estudiantiles. Facilita a los administradores la configuración de votaciones, la gestión de participantes y la visualización de resultados en tiempo real. "Voto Smart" asegura la seguridad de los datos y ofrece una interfaz intuitiva, garantizando un proceso electoral eficiente y confiable.
 
 | Integrantes       | Correo                        | Rol         |
 |-------------------|-------------------------------|-------------|
