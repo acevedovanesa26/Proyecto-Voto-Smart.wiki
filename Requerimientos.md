@@ -58,12 +58,11 @@
 # Requerimientos No Funcionales de Voto Smart
 
 ## 1. Seguridad
-- Los datos sensibles deben estar **encriptados**.
 - Solo el **Administrador** tiene acceso a la gestión de elecciones y resultados.
 
 ## 2. Rendimiento
-- Soporta al menos **500 votantes** sin afectar el rendimiento.
-- Operaciones rápidas, con tiempos de respuesta menores a **2 segundos**.
+- Soporta al menos **200 votantes** sin afectar el rendimiento.
+
 
 ## 3. Escalabilidad
 - La aplicación debe poder **adaptarse** fácilmente a otras instituciones y manejar varias elecciones.
