@@ -9,10 +9,6 @@
   - **Nombre de la elección** (campo obligatorio).
   - **Fecha y hora de inicio** y **fecha y hora de finalización** (campos obligatorios).
   - **Máximo de cinco candidatos por elección** (configurable).
-- Cada elección debe tener un **estado**:
-  - **Pendiente**: Hasta que se alcanza la fecha de inicio.
-  - **Activa**: Mientras se permite la votación.
-  - **Finalizada**: Una vez concluida la fecha de fin.
 
 ## 3. Gestión de Candidatos
 - El Administrador puede agregar candidatos a una elección proporcionando la siguiente información:
@@ -34,9 +30,8 @@
 - Una vez emitido el voto, este **no puede ser modificado** ni se permite volver a votar.
 
 ## 6. Autenticación y Seguridad
-- **Administrador**: El Administrador inicia sesión con credenciales seguras (nombre de usuario y contraseña).
+- **Administrador**: El Administrador inicia sesión con (nombre de usuario y contraseña).
 - **Estudiantes**: Los estudiantes se identifican solo con su **código de estudiante**.
-- Todos los datos deben estar **encriptados** para garantizar la seguridad y privacidad del proceso.
 
 ## 7. Resultados en Tiempo Real
 - El Administrador puede visualizar los resultados **en tiempo real** durante la votación.
