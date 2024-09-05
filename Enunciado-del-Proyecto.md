@@ -1,6 +1,6 @@
 
 
-# **1. Enunciado del Proyecto**
+
 
 La aplicación de votaciones digitales para la elección de representantes de curso es una plataforma desarrollada en Java, enfocada en facilitar la organización y gestión de procesos electorales en línea dentro de un entorno educativo específico, como un grupo de estudiantes de un curso. Este proyecto surge con el objetivo de modernizar y simplificar el proceso de selección de representantes estudiantiles, brindando al Administrador una herramienta robusta que asegura tanto la eficiencia como la transparencia en cada etapa del proceso electoral.
 
