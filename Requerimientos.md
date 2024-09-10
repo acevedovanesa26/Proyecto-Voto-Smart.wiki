@@ -1,66 +1,18 @@
-# Requerimientos Funcionales de Voto Smart
-
-## 1. Inicio de Sesión y Autenticación
-- **Administrador**: El Administrador debe iniciar sesión con un **nombre de usuario** y **contraseña** asignados. Solo el Administrador tiene permisos para crear, gestionar elecciones y visualizar resultados.
-- **Estudiantes (Votantes)**: Los estudiantes se autentican usando únicamente su **código de estudiante** al momento de registrarse para votar.
-
-## 2. Creación y Configuración de Elecciones
-- El Administrador debe poder crear nuevas elecciones definiendo los siguientes parámetros:
-  - **Nombre de la elección** (campo obligatorio).
-  - **Fecha y hora de inicio** y **fecha y hora de finalización** (campos obligatorios).
-  - **Máximo de cinco candidatos por elección** (configurable).
-
-## 3. Gestión de Candidatos
-- El Administrador puede agregar candidatos a una elección proporcionando la siguiente información:
-  - **Nombre completo** del candidato (campo obligatorio).
-  - **Breve descripción** del candidato (campo opcional).
-  - **Imagen** del candidato (opcional).
-- Los candidatos pueden ser **editados** o **eliminados** hasta que la elección comience. No se permiten modificaciones después del inicio de la votación.
-
-## 4. Registro de Estudiantes (Votantes)
-- Los estudiantes deben registrarse proporcionando solo:
-  - **Código de estudiante** (campo obligatorio).
-  - **Nombre completo** (campo obligatorio).
-- El registro les permite acceder al sistema y participar en elecciones activas.
-- Un estudiante solo puede emitir un voto por elección.
-
-## 5. Proceso de Votación
-- La votación se llevará a cabo exclusivamente en el **computador del Administrador**, bajo su supervisión directa.
-- Cada votante selecciona un único candidato por elección.
-- Una vez emitido el voto, este **no puede ser modificado** ni se permite volver a votar.
-
-## 6. Autenticación y Seguridad
-- **Administrador**: El Administrador inicia sesión con (nombre de usuario y contraseña).
-- **Estudiantes**: Los estudiantes se identifican solo con su **código de estudiante**.
-
-## 7. Resultados en Tiempo Real
-- El Administrador puede visualizar los resultados **en tiempo real** durante la votación.
-- Los votantes solo podrán ver los resultados una vez que la elección haya concluido y el Administrador lo haya autorizado.
-
-## 8. Exportación de Resultados
-- Al finalizar la elección, el Administrador puede **exportar los resultados en formato PDF** con los siguientes detalles:
-  - **Nombre de la elección**.
-  - **Candidatos** y **número total de votos recibidos por cada uno**.
-  - **Fecha y hora de la elección**.
-
-## 9. Interfaz de Usuario Intuitiva
-- La aplicación debe proporcionar una **interfaz gráfica clara y fácil de usar** tanto para el Administrador como para los votantes.
-- La interfaz para la votación debe ser simple, permitiendo a los estudiantes registrarse y votar sin complicaciones.
-
-## 10. Acceso Exclusivo en el Computador del Administrador
-- La aplicación debe estar **disponible solo en el computador del Administrador**, eliminando el acceso desde otros dispositivos como móviles o tablets, garantizando así el control total del proceso de votación.
-
-# Requerimientos No Funcionales de Voto Smart
-
-## 1. Seguridad
-- Solo el **Administrador** tiene acceso a la gestión de elecciones y resultados.
-
-## 2. Rendimiento
-- Soporta al menos **200 votantes** sin afectar el rendimiento.
 
 
-## 3. Escalabilidad
-- La aplicación debe poder **adaptarse** fácilmente a otras instituciones y manejar varias elecciones.
-
-## 4. Usabilidad
-- Interfaz **fácil de usar** y mensajes de error claros para los usuarios.
+| Código  | Descripción                                                                                                                                                                                                                                                                                                           | Rol           | Usuario Funcional |
+|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|-------------------|
+| RQ-01   | El Administrador debe iniciar sesión con un nombre de usuario y contraseña asignados, y gestionar las elecciones desde la interfaz de administración. Tiene permisos exclusivos para crear, configurar, visualizar resultados y exportar los datos de la votación.                                                       | Administrador | Vanesa Acevedo    |
+| RQ-02   | Los votantes se registran proporcionando su código de estudiante. Luego de registrarse, se genera un código aleatorio único que será requerido para emitir el voto. Este mecanismo garantiza que cada votante emita solo un voto, evitando duplicaciones o votos incorrectos.                                           | Votante       | Vanesa Acevedo    |
+| RQ-03   | El Administrador puede crear elecciones nuevas especificando un nombre, una fecha y hora de inicio, una fecha y hora de finalización, y un máximo de cinco candidatos. Cada uno de estos parámetros es obligatorio, y se puede configurar individualmente para cada nueva elección.                                      | Administrador | Vanesa Acevedo    |
+| RQ-04   | Los candidatos se añaden a la elección proporcionando su nombre completo (obligatorio), una breve descripción (opcional) y una imagen (opcional). Los candidatos pueden ser editados o eliminados hasta el momento en que comienza la elección, después del cual no se permite realizar modificaciones.               | Administrador | Vanesa Acevedo    |
+| RQ-05   | Los votantes deben registrarse proporcionando su código de estudiante y nombre completo. Al finalizar el registro, el sistema genera un código aleatorio que el votante utilizará para emitir su voto, asegurando así que cada votante participe solo una vez por elección.                                           | Votante       | Vanesa Acevedo    |
+| RQ-06   | La votación se realiza a través de hasta 10 computadores configurados previamente para participar en el sistema de votación. Cada dispositivo está autorizado para que los votantes puedan emitir su voto de manera independiente, sin necesidad de supervisión directa, permitiendo una votación simultánea en múltiples ubicaciones. | Votante       | Vanesa Acevedo    |
+| RQ-07   | El Administrador tiene acceso a los resultados en tiempo real, pero los votantes solo pueden visualizar los resultados finales después de que la elección haya concluido, siempre y cuando el Administrador lo permita. Esto asegura que los resultados sean confidenciales hasta que se autorice su visualización pública. | Administrador | Vanesa Acevedo    |
+| RQ-08   | Al terminar la elección, el Administrador puede exportar los resultados en un archivo PDF que incluye el nombre de la elección, los nombres de los candidatos, el número total de votos recibidos por cada uno y la fecha y hora de la votación.                                                                         | Administrador | Vanesa Acevedo    |
+| RQ-09   | La aplicación cuenta con una interfaz gráfica diseñada para ser intuitiva y fácil de usar. Tanto el Administrador como los votantes interactúan con la plataforma mediante interfaces separadas, optimizadas para sus roles, y con flujos simples que guían a los usuarios a través del proceso de votación sin complicaciones. | Administrador/Votante | Vanesa Acevedo  |
+| RQ-10   | La plataforma está diseñada para operar en hasta 10 computadores configurados para participar en el proceso de votación. Estos dispositivos no requieren estar centralizados ni ser supervisados directamente, garantizando un entorno flexible en términos de ubicación y control del proceso de votación.                | Administrador | Vanesa Acevedo    |
+| RNF-01  | Solo el Administrador tiene acceso a las funciones de gestión de elecciones y la visualización de resultados, asegurando la seguridad de los datos y la confidencialidad del proceso.                                                                                                                                      | Administrador | Liseth Osorio     |
+| RNF-02  | El sistema soporta hasta 200 votantes simultáneos sin comprometer el rendimiento, permitiendo un proceso de votación fluido y sin demoras perceptibles para los usuarios.                                                                                                                                                 | Administrador | Liseth Osorio     |
+| RNF-03  | La aplicación está diseñada para ser escalable, permitiendo que sea implementada en diferentes instituciones y que pueda gestionar múltiples elecciones en paralelo sin necesidad de modificaciones estructurales.                                                                                                      | Administrador | Liseth Osorio     |
+| RNF-04  | La plataforma cuenta con una interfaz amigable, con mensajes de error claros que ayudan a los usuarios a identificar y resolver problemas rápidamente durante el proceso de votación.                                                                                                                                      | Administrador/Votante | Liseth Osorio  |
