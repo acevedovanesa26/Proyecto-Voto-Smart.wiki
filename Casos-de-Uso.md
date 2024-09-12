@@ -25,7 +25,7 @@
 
 | Paso | Solución|
 | -----| ---- |
-|  |
+|Credenciales incorrectas |Mostrar mensaje de error "Nombre de usuario o contraseña incorrectos" |
 
 ## Registro de Votante
 
