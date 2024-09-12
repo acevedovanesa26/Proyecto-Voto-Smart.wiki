@@ -139,3 +139,31 @@
 | -----| ---- |
 |No hay resultados disponibles |Mostrar mensaje de error "No hay resultados disponibles"|
 
+## Exportación de Resultados
+
+| Campo| Información|
+| -----| ---- |
+| Autor |@usuario - 12/09/2024|
+| Nombre |Exportar Resultados|
+| Descripción |Al terminar la elección, el Administrador puede exportar los resultados en un archivo PDF que incluye detalles de la elección, candidatos y votos|
+| Datos salida |Archivo PDF con resultados|
+| Actor |Administrador|
+| Requerimiento  base  |RQ-08|
+| Precondiciones  |La elección ha terminado y los resultados están disponibles|
+| Postcondiciones |Archivo PDF generado y descargado por el Administrador|
+| Mockup| < < Imagen de referencia > > |
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+|Selecciona exportar resultados en formato PDF |Genera el archivo PDF con los resultados|
+|Descarga el archivo PDF |Proporciona el archivo PDF para descarga|
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+|Error en la generación del archivo PDF |Mostrar mensaje de error "Error al generar el archivo PDF"|
+
