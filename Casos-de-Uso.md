@@ -167,3 +167,29 @@
 | -----| ---- |
 |Error en la generación del archivo PDF |Mostrar mensaje de error "Error al generar el archivo PDF"|
 
+## Interfaz Gráfica
+
+| Campo| Información|
+| -----| ---- |
+| Autor |@usuario - 12/09/2024|
+| Nombre |Interfaz Gráfica de Usuario|
+| Descripción |La aplicación cuenta con una interfaz gráfica intuitiva y fácil de usar, optimizada para cada rol|
+| Datos salida |Interfaz gráfica amigable|
+| Actor |Administrador / Votante|
+| Requerimiento  base  |RNF-09|
+| Precondiciones  |La aplicación está en funcionamiento|
+| Postcondiciones |Los usuarios interactúan con la aplicación de manera eficiente|
+| Mockup| < < Imagen de referencia > > |
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+|Navega por la interfaz de usuario |Proporciona flujos guiados y mensajes de error claros|
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+|Problemas de navegación |Mostrar mensajes de error claros y sugerencias para la solución |
