@@ -33,7 +33,7 @@
 | -----| ---- |
 | Autor | @usuario - 12/09/2024 |
 | Nombre |Registrar Votante|
-| Descripción |Los votantes se registran proporcionando su código de estudiante y nombre completo. Se genera un código aleatorio único para cada votante para emitir su voto|
+| Descripción |Los votantes se registran proporcionando su código de estudiante y, al momento del registro, se les genera un código aleatorio único que será requerido para emitir su voto por cada elección deben hacer un registro. Este mecanismo garantiza que cada votante emita solo un voto, evitando duplicaciones o votos incorrectos.|
 | Datos salida| Código aleatorio único|
 | Actor |Votante|
 | Requerimiento  base  |RQ-02|
