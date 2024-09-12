@@ -39,7 +39,7 @@
 | Requerimiento  base  |RQ-02|
 | Precondiciones  |El votante tiene un código de estudiante|
 | Postcondiciones |El votante recibe un código único para emitir su voto|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| |
 
 ## Flujo
 
@@ -67,7 +67,7 @@
 | Requerimiento  base  |RQ-03|
 | Precondiciones  |El Administrador está autenticado|
 | Postcondiciones |La nueva elección está configurada en el sistema|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| |
 
 ## Flujo
 
@@ -96,7 +96,7 @@
 | Requerimiento  base  |RQ-04|
 | Precondiciones  |La elección está en estado editable|
 | Postcondiciones |Los candidatos se han añadido, editado o eliminado correctamente|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| |
 
 ## Flujo
 
@@ -124,7 +124,7 @@
 | Requerimiento  base  |RQ-07|
 | Precondiciones  |La elección ha terminado y se ha autorizado la visualización|
 | Postcondiciones |Resultados visualizados según los permisos establecidos|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| |
 
 ## Flujo
 
@@ -151,7 +151,7 @@
 | Requerimiento  base  |RQ-08|
 | Precondiciones  |La elección ha terminado y los resultados están disponibles|
 | Postcondiciones |Archivo PDF generado y descargado por el Administrador|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| |
 
 ## Flujo
 
@@ -179,7 +179,7 @@
 | Requerimiento  base  |RNF-09|
 | Precondiciones  |La aplicación está en funcionamiento|
 | Postcondiciones |Los usuarios interactúan con la aplicación de manera eficiente|
-| Mockup| < < Imagen de referencia > > |
+| Mockup| |
 
 ## Flujo
 
