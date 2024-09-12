@@ -111,3 +111,31 @@
 | Paso | Solución|
 | -----| ---- |
 |No se puede editar candidato después del inicio de la elección |Mostrar mensaje de error "No se pueden realizar cambios después del inicio de la elección"|
+
+## Visualización de Resultados
+
+| Campo| Información|
+| -----| ---- |
+| Autor |@usuario - 12/09/2024|
+| Nombre |Visualizar Resultados|
+| Descripción |El Administrador puede ver resultados en tiempo real, mientras que los votantes solo pueden ver los resultados finales después de la elección si el Administrador lo permite|
+| Datos salida |Resultados de la elección en tiempo real y/o finales|
+| Actor |Administrador / Votante|
+| Requerimiento  base  |RQ-07|
+| Precondiciones  |La elección ha terminado y se ha autorizado la visualización|
+| Postcondiciones |Resultados visualizados según los permisos establecidos|
+| Mockup| < < Imagen de referencia > > |
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+|Accede a la sección de resultados |Muestra resultados en tiempo real o finales|
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+|No hay resultados disponibles |Mostrar mensaje de error "No hay resultados disponibles"|
+
