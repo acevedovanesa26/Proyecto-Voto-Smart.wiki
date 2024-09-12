@@ -61,7 +61,7 @@
 | -----| ---- |
 | Autor | @usuario - 12/09/2024|
 | Nombre | Crear Elección|
-| Descripción | El Administrador puede crear nuevas elecciones especificando nombre, fecha y hora de inicio y fin, y hasta cinco candidatos|
+| Descripción | El Administrador puede crear elecciones nuevas especificando un nombre, una fecha y hora de inicio, una fecha y hora de finalización, y un máximo de cinco candidatos. Cada uno de estos parámetros es obligatorio, y se puede configurar individualmente para cada nueva elección.|
 | Datos salida| Detalles de la elección, incluyendo nombre, fechas y candidatos|
 | Actor | Administrador|
 | Requerimiento  base  |RQ-03|
@@ -91,7 +91,7 @@
 | Autor |@usuario - 12/09/2024|
 | Nombre |Gestionar Candidatos|
 | Descripción |El Administrador puede añadir, editar o eliminar candidatos antes del inicio de la elección|
-| Datos salida| Detalles actualizados de los candidatos|
+| Datos salida| Detalles actualizados de los candidatos. Los candidatos pueden ser editados (Descripción, Nombre, Imagen) estos datos los puede obtener presencial con cada candidato o que estos mismos envien esa información al correo del administrador para que pueda revisar y crearlos o eliminados hasta el momento en que comienza la elección, después del cual no se permite realizar modificaciones|
 | Actor |Administrador|
 | Requerimiento  base  |RQ-04|
 | Precondiciones  |La elección está en estado editable|
@@ -118,8 +118,7 @@
 | -----| ---- |
 | Autor |@usuario - 12/09/2024|
 | Nombre |Visualizar Resultados|
-| Descripción |El Administrador puede ver resultados en tiempo real, mientras que los votantes solo pueden ver los resultados finales después de la elección si el Administrador lo permite|
-| Datos salida |Resultados de la elección en tiempo real y/o finales|
+| Descripción |El Administrador tiene acceso a los resultados en tiempo real, pero los votantes solo pueden visualizar los resultados finales (Visualizar votos por cada candidato, nombre de candidato, después de que la elección haya concluido, siempre y cuando el Administrador lo permita. Esto asegura que los resultados sean confidenciales hasta que se autorice su visualización pública.|
 | Actor |Administrador / Votante|
 | Requerimiento  base  |RQ-07|
 | Precondiciones  |La elección ha terminado y se ha autorizado la visualización|
@@ -145,7 +144,7 @@
 | -----| ---- |
 | Autor |@usuario - 12/09/2024|
 | Nombre |Exportar Resultados|
-| Descripción |Al terminar la elección, el Administrador puede exportar los resultados en un archivo PDF que incluye detalles de la elección, candidatos y votos|
+| Descripción |Al terminar la elección, el Administrador puede exportar los resultados en un archivo PDF que incluye el nombre de la elección, los nombres de los candidatos, el número total de votos recibidos por cada uno y la fecha y hora de la votación.  |
 | Datos salida |Archivo PDF con resultados|
 | Actor |Administrador|
 | Requerimiento  base  |RQ-08|
@@ -173,7 +172,7 @@
 | -----| ---- |
 | Autor |@usuario - 12/09/2024|
 | Nombre |Interfaz Gráfica de Usuario|
-| Descripción |La aplicación cuenta con una interfaz gráfica intuitiva y fácil de usar, optimizada para cada rol|
+| Descripción |La aplicación cuenta con una interfaz gráfica diseñada para ser intuitiva y fácil de usar. Tanto el Administrador como los votantes interactúan con la plataforma mediante interfaces separadas, optimizadas para sus roles, y con flujos simples que guían a los usuarios a través del proceso de votación sin complicaciones.|
 | Datos salida |Interfaz gráfica amigable|
 | Actor |Administrador / Votante|
 | Requerimiento  base  |RNF-09|
