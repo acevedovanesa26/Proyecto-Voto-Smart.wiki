@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor |@usuario - 12/09/2024|
 | Nombre |Iniciar sesión del Administrador|
-| Descripción |El Administrador debe iniciar sesión con un nombre de usuario y una contraseña asignados, gestionar elecciones desde la interfaz de administración y cambiar la contraseña predeterminada.|
+| Descripción |El Administrador debe iniciar sesión con un nombre de usuario y contraseña asignados (Crear contraseña de administrador), y gestionar las elecciones desde la interfaz de administración. Tiene permisos exclusivos para crear, configurar, visualizar resultados y exportar los datos de la votación. (Podrá cambiar la contraseña predeterminada en una pantalla donde pedirá la clave y confirmación de la misma)|
 | Datos salida|N/A|
 | Actor |Administrador|
 | Requerimiento  base  |RQ-01|
