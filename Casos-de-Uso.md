@@ -84,3 +84,30 @@
 | -----| ---- |
 |Fechas inválidas| Mostrar mensaje de error "Fechas o horas inválidas"|
 
+## Gestión de Candidatos
+
+| Campo| Información|
+| -----| ---- |
+| Autor |@usuario - 12/09/2024|
+| Nombre |Gestionar Candidatos|
+| Descripción |El Administrador puede añadir, editar o eliminar candidatos antes del inicio de la elección|
+| Datos salida| Detalles actualizados de los candidatos|
+| Actor |Administrador|
+| Requerimiento  base  |RQ-04|
+| Precondiciones  |La elección está en estado editable|
+| Postcondiciones |Los candidatos se han añadido, editado o eliminado correctamente|
+| Mockup| < < Imagen de referencia > > |
+
+## Flujo
+
+| Actor | Sistema|
+| -----| ---- |
+|Añade o edita la información del candidato |Guarda los cambios en el sistema|
+|Confirma los cambios |Actualiza la información de los candidatos|
+
+
+## Excepciones
+
+| Paso | Solución|
+| -----| ---- |
+|No se puede editar candidato después del inicio de la elección |Mostrar mensaje de error "No se pueden realizar cambios después del inicio de la elección"|
