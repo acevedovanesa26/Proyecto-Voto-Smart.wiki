@@ -6,7 +6,7 @@
 ***
 # **Análisis**
 * [Requerimientos](https://github.com/acevedovanesa26/Proyecto/wiki/Requerimientos)
-* [Casos de Uso](https://github.com/acevedovanesa26/Proyecto/wiki/Casos-de-Uso)
+* [Casos de Uso](Listado-Casos-de-uso)
 
 ***
 
