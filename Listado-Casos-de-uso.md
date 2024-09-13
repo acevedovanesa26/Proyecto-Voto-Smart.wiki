@@ -5,4 +5,3 @@
 | [C03](C03-Creación-de-Elección) |  Añadir candidato| Alta|
 | [C04](C04-Gestión-de-Candidatos) |  Editar candidato | Baja|
 | [C05](C05-Visualización de Resultados) |  Visualizar votos en tiempo real | Media|
-| 
