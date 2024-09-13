@@ -1,5 +1,5 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
 | [C01](C01-Inicio-de-Sesión-del-Administrador) |  Iniciar sesión del Administrador  | Alta | 
-| [CU02](CU02-Ver-información-del-álbum) |  Ver información del álbum  | Baja | 
+| [C02](C02-Registro-de-Votante) |  Registro de Votante  | Alta | 
 | [CU03](CU03-Iniciar-sesion) |  Iniciar sesion | Media|
