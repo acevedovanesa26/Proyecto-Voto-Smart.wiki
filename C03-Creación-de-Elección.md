@@ -1,29 +1,29 @@
 
-## Creación de Elección
+## Editar Elección
 
 | Campo| Información|
 | -----| ---- |
 | Autor | @usuario - 12/09/2024|
-| Nombre | Crear Elección|
-| Descripción | El Administrador puede crear elecciones nuevas especificando un nombre, una fecha y hora de inicio, una fecha y hora de finalización, y un máximo de cinco candidatos. Cada uno de estos parámetros es obligatorio, y se puede configurar individualmente para cada nueva elección.|
-| Datos salida| Detalles de la elección, incluyendo nombre, fechas y candidatos|
-| Actor | Administrador|
-| Requerimiento  base  |RQ-03|
-| Precondiciones  |El Administrador está autenticado|
-| Postcondiciones |La nueva elección está configurada en el sistema|
-| Mockup| |
+| Nombre | Editar Elección|
+| Descripción |Modificar los detalles de una elección ya creada antes de que comience|
+| Datos salida| N/A|
+| Actor | Administrador/a|
+| Requerimiento  base  |RQ-02|
+| Precondiciones  |La elección no debe haber comenzado|
+| Postcondiciones |Los detalles de la elección son actualizados en el sistema|
+| Mockup| N/A|
 
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
-|Introduce el nombre de la elección| Guarda el nombre de la elección|
-|Define las fechas y horas de inicio y fin| Guarda las fechas y horas|
-|Añade hasta cinco candidatos| Guarda los detalles de los candidatos|
-|Confirma la creación de la elección| Registra la nueva elección en el sistema|
+|Selecciona una elección existente| Muestra los detalles actuales de la elección|
+|Modifica los campos necesarios| Actualiza los detalles de la elección en el sistema|
+|Confirma los cambios| Los cambios son guardados en el sistema|
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|Fechas inválidas| Mostrar mensaje de error "Fechas o horas inválidas"|
+|La elección ya ha comenzado| Muestra un mensaje de error y evita la edición|
+|Datos no válidos (fechas incorrectas, campos vacíos)| Muestra un mensaje de error y solicita corrección|
