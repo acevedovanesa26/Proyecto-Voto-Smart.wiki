@@ -10,5 +10,5 @@
 | [C08](C08-Registro-de-votantes) |  Registrar Votante | Media|
 | [C09](C09-Registro-y-emisión-de-votos) |  Emitir Voto | Media|
 | [C10](C10-Visualización-de-resultados-en-tiempo-real) |  Ver Resultados en Tiempo Real | Media|
-| [C11](C11-Exportación de-resultados-en-PDF) |  Exportar Resultados en PDF | Media|
+| [C11](C11-Exportación-de-resultados-en-PDF) |  Exportar Resultados en PDF | Media|
 
