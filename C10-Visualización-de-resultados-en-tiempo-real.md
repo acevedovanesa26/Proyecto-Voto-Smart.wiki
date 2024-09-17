@@ -7,7 +7,7 @@
 | Descripción |Permitir que el administrador/a visualice los resultados de una elección en tiempo real|
 | Datos salida|Resultados actualizados de la elección|
 | Actor |Administrador/a|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  |RQ-06|
 | Precondiciones  |La elección debe estar en curso|
 | Postcondiciones |Los resultados en tiempo real han sido visualizados correctamente|
 | Mockup| |
