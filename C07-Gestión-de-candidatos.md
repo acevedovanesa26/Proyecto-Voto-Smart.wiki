@@ -7,7 +7,7 @@
 | Descripción |Eliminar a un candidato de la lista antes de que inicie la elección|
 | Datos salida|N/A|
 | Actor |Administrador/a|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  |RQ-03|
 | Precondiciones  |La elección no debe haber comenzado|
 | Postcondiciones |El candidato es eliminado de la lista de la elección|
 | Mockup| |
