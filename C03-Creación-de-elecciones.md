@@ -7,7 +7,7 @@
 | Descripción |Modificar los detalles de una elección ya creada antes de que comience|
 | Datos salida| N/A|
 | Actor |Administrador/a|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  |RQ-02|
 | Precondiciones  | La elección no debe haber comenzado|
 | Postcondiciones |Los detalles de la elección son actualizados en el sistema|
 | Mockup||
