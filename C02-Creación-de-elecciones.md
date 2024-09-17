@@ -7,7 +7,7 @@
 | Descripción | Permitir al Administrador/a crear una nueva elección para ser gestionada en la plataforma|
 | Datos salida| N/A|
 | Actor |Administrador/a|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  |RQ-02|
 | Precondiciones  |El Administrador/a debe estar autenticado|
 | Postcondiciones | Se crea una nueva elección en el sistema, opción para añadir candidatos y gestionarla|
 | Mockup||
