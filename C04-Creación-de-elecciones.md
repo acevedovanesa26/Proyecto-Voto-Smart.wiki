@@ -7,7 +7,7 @@
 | Descripción |Permitir al Administrador/a eliminar una elección si esta aún no ha comenzado|
 | Datos salida|N/A|
 | Actor | Administrador/a|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  |RQ-02|
 | Precondiciones  |La elección no debe haber comenzado|
 | Postcondiciones |La elección es eliminada permanentemente del sistema|
 | Mockup| |
