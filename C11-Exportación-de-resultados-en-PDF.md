@@ -7,7 +7,7 @@
 | Descripción |Permitir que el administrador/a exporte los resultados finales de una elección en formato PDF|
 | Datos salida|Archivo PDF con los resultados finales|
 | Actor |Administrador/a|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  |RQ-07|
 | Precondiciones  |La elección debe haber finalizado|
 | Postcondiciones |Los resultados han sido exportados y descargados en formato PDF correctamente|
 | Mockup| |
