@@ -7,7 +7,7 @@
 | Descripción |Permitir que el votante emita su voto de manera segura y única en una elección|
 | Datos salida|Confirmación de voto registrado|
 | Actor |Votante|
-| Requerimiento  base  |RQ-04|
+| Requerimiento  base  |RNF-04|
 | Precondiciones  |El votante debe estar registrado y tener el código aleatorio para la elección|
 | Postcondiciones |El voto ha sido registrado de manera segura y no puede ser modificado|
 | Mockup||
