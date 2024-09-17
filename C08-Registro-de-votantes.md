@@ -7,7 +7,7 @@
 | Descripción |Permitir que el votante se registre en la plataforma para participar en la elección|
 | Datos salida|Código aleatorio para la votación|
 | Actor |Votante|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  |RQ-04|
 | Precondiciones  |El votante debe tener un código de estudiante válido proporcionado por la institución|
 | Postcondiciones |El votante está registrado en el sistema con un código de estudiante y un código aleatorio asignado|
 | Mockup| |
