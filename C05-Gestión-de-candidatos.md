@@ -7,7 +7,7 @@
 | Descripción |Permitir al Administrador/a agregar nuevos candidatos a una elección antes de su inicio|
 | Datos salida|N/A|
 | Actor |Administrador/a|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
+| Requerimiento  base  | RQ-03|
 | Precondiciones  |La elección debe estar creada y no haber comenzado|
 | Postcondiciones |El candidato es añadido a la lista de la elección|
 | Mockup||
