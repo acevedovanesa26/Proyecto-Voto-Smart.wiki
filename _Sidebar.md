@@ -9,8 +9,7 @@
 * [Casos de Uso](Listado-Casos-de-uso)
 
 ***
-# **Análisis**
-* [Requerimientos](https://github.com/acevedovanesa26/Proyecto/wiki/Requerimientos)
+# **Diseño**
 * [Diagramas](Diagramas)
 
 
