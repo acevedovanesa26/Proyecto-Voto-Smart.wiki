@@ -1,6 +1,7 @@
 **Casos de Uso**
 
-![casosdeuso](https://github.com/user-attachments/assets/c2ae3dd2-1d17-4262-a0d5-c91bd1201ce9)
+![casosdeuso1](https://github.com/user-attachments/assets/e31513f4-99c4-452e-a1cd-21bd69d18c8c)
+
 
 **Diagrama de Clases**
 
