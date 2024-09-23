@@ -10,7 +10,8 @@
 
 ***
 # **Diseño**
-* [Diagramas](Diagramas)
+* [Diagrama Casos de uso](Diagramas)
+* [Diagrama de Clases](Diagramas)
 
 
 
