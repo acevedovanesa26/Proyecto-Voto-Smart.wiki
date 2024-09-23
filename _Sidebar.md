@@ -11,7 +11,7 @@
 ***
 # **Diseño**
 * [Diagrama Casos de uso](https://github.com/acevedovanesa26/Proyecto/wiki/Diagrama-Casos-de-uso)
-* [Diagrama de Clases](Diagramas)
+* [Diagrama de Clases](https://github.com/acevedovanesa26/Proyecto/wiki/Diagrama-de-Clases)
 
 
 
