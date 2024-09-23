@@ -12,7 +12,7 @@
 # **Diseño**
 * [Diagrama Casos de uso](https://github.com/acevedovanesa26/Proyecto/wiki/Diagrama-Casos-de-uso)
 * [Diagrama de Clases](https://github.com/acevedovanesa26/Proyecto/wiki/Diagrama-de-Clases)
-
+* [Diagrama de Componentes](https://github.com/acevedovanesa26/Proyecto/wiki/Diagrama-de-Componentes)
 
 
 
