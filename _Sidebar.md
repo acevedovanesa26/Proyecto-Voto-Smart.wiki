@@ -14,5 +14,7 @@
 * [Diagrama de Clases](https://github.com/acevedovanesa26/Proyecto/wiki/Diagrama-de-Clases)
 * [Diagrama de Componentes](https://github.com/acevedovanesa26/Proyecto/wiki/Diagrama-de-Componentes)
 
-
+***
+# **Pruebas**
+* [Plan de Pruebas](https://github.com/acevedovanesa26/Proyecto/wiki/Plan-de-Pruebas)
 
