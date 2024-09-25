@@ -16,14 +16,14 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Selecciona un candidato de la lista|Muestra la opción para eliminar al candidato|
-|Elimina al candidato seleccionado|Elimina el candidato de la base de datos|
-|Confirma la acción de eliminación|La eliminación es confirmada|
+|1. Selecciona un candidato de la lista|2. Muestra la opción para eliminar al candidato|
+|3. Elimina al candidato seleccionado|4. Elimina el candidato de la base de datos|
+|5. Confirma la acción de eliminación|6. La eliminación es confirmada|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|La elección ha comenzado|Muestra un mensaje de error y evita la eliminación|
-|El candidato no existe|Muestra un mensaje de error|
+|1. La elección ha comenzado|2. Muestra un mensaje de error y evita la eliminación|
+|3. El candidato no existe|4. Muestra un mensaje de error|
