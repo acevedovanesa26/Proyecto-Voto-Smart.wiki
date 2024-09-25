@@ -16,14 +16,14 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Accede al panel de elecciones|Muestra el formulario para añadir una nueva elección|
-|Proporciona los detalles necesarios|Crea la elección con los detalles proporcionados|
-|Confirma la creación de la elección|La elección es añadida al sistema|
+|1. Accede al panel de elecciones|2. Muestra el formulario para añadir una nueva elección|
+|3. Proporciona los detalles necesarios|4. Crea la elección con los detalles proporcionados|
+|5. Confirma la creación de la elección|6. La elección es añadida al sistema|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|No se llenan todos los campos requeridos|Muestra un mensaje de error y evita la creación|
-|La fecha de inicio es posterior a la de fin|Muestra un mensaje de error y solicita corrección|
+|1. No se llenan todos los campos requeridos|2. Muestra un mensaje de error y evita la creación|
+|3. La fecha de inicio es posterior a la de fin|4. Muestra un mensaje de error y solicita corrección|
