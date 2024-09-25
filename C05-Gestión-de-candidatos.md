@@ -16,9 +16,9 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|1.Selecciona la opción de añadir candidato|2.Muestra el formulario para añadir un nuevo candidato|
-|3.Proporciona los detalles requeridos del candidato|4.Añade el candidato a la base de datos|
-|5.Confirma la acción|6.El candidato es agregado a la lista de la elección|
+|1. Selecciona la opción de añadir candidato|2. Muestra el formulario para añadir un nuevo candidato|
+|3. Proporciona los detalles requeridos del candidato|4. Añade el candidato a la base de datos|
+|5. Confirma la acción|6. El candidato es agregado a la lista de la elección|
 
 
 ## Excepciones
