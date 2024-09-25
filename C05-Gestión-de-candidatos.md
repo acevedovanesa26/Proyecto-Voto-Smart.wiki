@@ -4,7 +4,7 @@
 | -----| ---- |
 | Autor | @usuario - 12/09/2024|
 | Nombre |Añadir Candidato|
-| Descripción |Permitir al Administrador/a agregar nuevos candidatos a una elección antes de su inicio|
+| Descripción |Permitir al Administrador/a agregar nuevos candidatos ingresando el nombre, una breve descripción y opcionalmente una imagen del candidato a una elección antes de su inicio.|
 | Datos salida|N/A|
 | Actor |Administrador/a|
 | Requerimiento  base  | RQ-03|
