@@ -16,16 +16,16 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Accede a la ventana de votación con su código de estudiante y código aleatorio|Muestra la ventana de votación|
-|Selecciona la elección en la que desea votar|Muestra las opciones de votación disponibles|
-|Selecciona el candidato de su preferencia|Registra el voto y confirma la emisión|
-|El sistema confirma la emisión del voto|El voto es registrado y no puede ser modificado|
+|1. Accede a la ventana de votación con su código de estudiante y código aleatorio|2. Muestra la ventana de votación|
+|3. Selecciona la elección en la que desea votar|4. Muestra las opciones de votación disponibles|
+|5. Selecciona el candidato de su preferencia|6. Registra el voto y confirma la emisión|
+|7. El sistema confirma la emisión del voto|8. El voto es registrado y no puede ser modificado|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|Códigos no coinciden|Muestra un mensaje de error y evita el voto|
-|Votante ya ha votado|Muestra un mensaje de error y evita un segundo voto|
-|Elección no disponible|Muestra un mensaje de error|
+|1. Códigos no coinciden|2. Muestra un mensaje de error y evita el voto|
+|3. Votante ya ha votado|4. Muestra un mensaje de error y evita un segundo voto|
+|5. Elección no disponible|6. Muestra un mensaje de error|
