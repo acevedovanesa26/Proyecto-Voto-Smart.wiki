@@ -16,12 +16,12 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Accede a la pantalla de resultados en tiempo rea|Muestra los resultados actualizados de la elección|
-||Actualiza los resultados conforme se emiten votos|
+|1. Accede a la pantalla de resultados en tiempo rea|2. Muestra los resultados actualizados de la elección|
+||3. Actualiza los resultados conforme se emiten votos|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|No hay datos de resultados disponibles|Muestra un mensaje indicando que los resultados aún no están disponibles|
+|1. No hay datos de resultados disponibles|2. Muestra un mensaje indicando que los resultados aún no están disponibles|
