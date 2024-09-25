@@ -25,5 +25,5 @@
 
 | Paso | Solución|
 | -----| ---- |
-|Datos requeridos no ingresados|Muestra un mensaje de error y solicita ingreso de datos|
-|Número de candidatos excede el límite|Muestra un mensaje de error y evita añadir más candidatos|
+|1. Datos requeridos no ingresados|2. Muestra un mensaje de error y solicita ingreso de datos|
+|3. Número de candidatos excede el límite|4. Muestra un mensaje de error y evita añadir más candidatos|
