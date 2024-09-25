@@ -16,14 +16,14 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Selecciona un candidato de la lista|Muestra los detalles actuales del candidato|
-|Edita los detalles del candidato|Actualiza los datos del candidato en el sistema|
-|Confirma los cambios realizados|Los cambios son guardados en la base de datos|
+|1. Selecciona un candidato de la lista|2. Muestra los detalles actuales del candidato|
+|3. Edita los detalles del candidato|4. Actualiza los datos del candidato en el sistema|
+|5. Confirma los cambios realizados|6. Los cambios son guardados en la base de datos|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|Datos no válidos|Muestra un mensaje de error y solicita corrección|
-|La elección ha comenzado|Muestra un mensaje de error y evita la edición|
+|1. Datos no válidos|2. Muestra un mensaje de error y solicita corrección|
+|3. La elección ha comenzado|4. Muestra un mensaje de error y evita la edición|
