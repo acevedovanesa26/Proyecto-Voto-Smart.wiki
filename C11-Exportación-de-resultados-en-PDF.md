@@ -16,12 +16,12 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Accede a la pantalla de resultados|Muestra la opción para exportar los resultados|
-|Selecciona la opción para exportar en PDF|Genera el archivo PDF con los resultados finales|
-|El sistema descarga el archivo PDF con los resultados finales|El archivo PDF es descargado correctamente|
+|1. Accede a la pantalla de resultados|2. Muestra la opción para exportar los resultados|
+|3. Selecciona la opción para exportar en PDF|4. Genera el archivo PDF con los resultados finales|
+|5. El sistema descarga el archivo PDF con los resultados finales|6. El archivo PDF es descargado correctamente|
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|Error en la generación del PDF|Muestra un mensaje de error|
+|1. Error en la generación del PDF|2. Muestra un mensaje de error|
