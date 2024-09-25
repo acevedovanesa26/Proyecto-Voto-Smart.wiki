@@ -16,14 +16,14 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Selecciona una elección existente|Muestra los detalles actuales de la elección|
-|Modifica los campos necesarios |Actualiza los detalles de la elección en el sistema|
-|Confirma los cambios|Los cambios son guardados en el sistema|
+|1. Selecciona una elección existente|2. Muestra los detalles actuales de la elección|
+|3. Modifica los campos necesarios |4. Actualiza los detalles de la elección en el sistema|
+|5. Confirma los cambios|5. Los cambios son guardados en el sistema|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|La elección ya ha comenzado|Muestra un mensaje de error y evita la edición|
-|Datos no válidos (fechas incorrectas, campos vacíos)|Muestra un mensaje de error y solicita corrección|
+|1. La elección ya ha comenzado|2. Muestra un mensaje de error y evita la edición|
+|3. Datos no válidos (fechas incorrectas, campos vacíos)|4. Muestra un mensaje de error y solicita corrección|
