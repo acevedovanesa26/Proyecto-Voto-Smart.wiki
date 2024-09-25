@@ -16,14 +16,14 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Selecciona una elección| Muestra la opción para eliminar la elección|
-|Confirma la acción de eliminación|Elimina la elección del sistema|
-|La elección es eliminada del sistema|La eliminación es confirmada|
+|1. Selecciona una elección|2. Muestra la opción para eliminar la elección|
+|3. Confirma la acción de eliminación|4. Elimina la elección del sistema|
+|5. La elección es eliminada del sistema|6. La eliminación es confirmada|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|La elección ya ha comenzado|Muestra un mensaje de error y evita la eliminación|
-|La elección no existe|Muestra un mensaje de error|
+|1. La elección ya ha comenzado|2. Muestra un mensaje de error y evita la eliminación|
+|3. La elección no existe|4. Muestra un mensaje de error|
