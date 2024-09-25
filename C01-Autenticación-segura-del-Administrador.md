@@ -17,13 +17,13 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|Accede a la pantalla de inicio de sesión.| Muestra la pantalla de inicio de sesión|
-|Ingresa su nombre de usuario y contraseña| Valida el nombre de usuario y la contraseña|
-||Si son correctas, redirige al administrador/a al panel de control|
+|1. Accede a la pantalla de inicio de sesión.|2. Muestra la pantalla de inicio de sesión|
+|3. Ingresa su nombre de usuario y contraseña|4. Valida el nombre de usuario y la contraseña|
+||5. Si son correctas, redirige al administrador/a al panel de control|
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-|Nombre de usuario o contraseña incorrectos|Muestra un mensaje de error|
+|1. Nombre de usuario o contraseña incorrectos|2. Muestra un mensaje de error|
