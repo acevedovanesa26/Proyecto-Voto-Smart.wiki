@@ -1,2 +1,2 @@
 
-![casos de uso](https://github.com/user-attachments/assets/5a06f304-a0f3-4d57-adf9-c10767d8ed00)
+![casos de uso (1)](https://github.com/user-attachments/assets/3794e261-fce5-416e-9410-096b73d1e9c9)
