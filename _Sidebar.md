@@ -16,4 +16,5 @@
 ***
 # **Pruebas**
 * [Plan de Pruebas](https://github.com/acevedovanesa26/Proyecto/wiki/Plan-de-Pruebas)
+* [Formato Plan de Pruebas](https://github.com/acevedovanesa26/Proyecto/wiki/Formato-Plan-de-Pruebas)
 
