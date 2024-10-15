@@ -1,1 +1,1 @@
-![Diagramadeclasee](https://github.com/user-attachments/assets/b7487c21-501b-4eb5-9074-2e0b1beb4a2a)
+![class-diagram-2](https://github.com/user-attachments/assets/6a930e1a-6832-4df4-9408-a3976d73aad3)
