@@ -18,7 +18,7 @@
 | -----| ---- |
 |1. Selecciona una elección existente|2. Muestra los detalles actuales de la elección|
 |3. Modifica los campos necesarios |4. Actualiza los detalles de la elección en el sistema|
-|5. Confirma los cambios|5. Los cambios son guardados en el sistema|
+|5. Los cambios son guardados en el sistema| |
 
 
 ## Excepciones
