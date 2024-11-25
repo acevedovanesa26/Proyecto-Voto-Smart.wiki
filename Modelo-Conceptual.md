@@ -1,4 +1,4 @@
-![Imagen1](https://github.com/user-attachments/assets/314eb9b2-d0fe-4224-b98f-715b34cbe2a5)
+![image](https://github.com/user-attachments/assets/4b4a9e77-cf13-4ea6-9570-0188f7cb9f5b)
 
 | CONCEPTO         | DESCRIPCIÓN                                                                                                     | OBSERVACIONES                                 |
 |------------------|-----------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
