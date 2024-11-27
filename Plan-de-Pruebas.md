@@ -7,4 +7,4 @@ Este plan de pruebas detalla las pruebas necesarias para asegurar el correcto fu
 Los objetivos incluyen verificar la correcta autenticación, la adición y gestión de elecciones y candidatos, la capacidad de votantes para registrarse y votar, así como la precisión en la presentación y exportación de resultados. Este plan proporciona un marco estructurado para asegurar que el sistema opere de acuerdo con los requisitos establecidos antes de su lanzamiento.
 
 
-[PLAN DE PRUEBAS ](https://github.com/user-attachments/files/17898684/PLAN.DE.PRUEBAS.pdf)
+[PLAN DE PRUEBAS ](https://github.com/user-attachments/files/17927270/FORMATO.PLAN.DE.PRUEBAS.FINAL.pdf)
