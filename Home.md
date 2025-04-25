@@ -6,4 +6,4 @@ La aplicación de votaciones digitales "Voto Smart" es una herramienta diseñada
 | Integrantes       | Correo                        | Rol         |
 |-------------------|-------------------------------|-------------|
 | Vanesa Acevedo    | vacevedom1@ucentral.edu.co    | Desarrollador |
-| Liseth Osorio     | losoriop@ucentral.edu.co      | Desarrollador |
+
